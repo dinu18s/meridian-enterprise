@@ -78,6 +78,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <BrowserRouter
+        basename={import.meta.env.BASE_URL}
         future={{
           v7_startTransition: true,
           v7_relativeSplatPath: true,
